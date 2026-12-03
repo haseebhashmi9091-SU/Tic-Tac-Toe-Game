@@ -1,8 +1,8 @@
-# 🎮 Tic-Tac-Toe Game
+#  Tic-Tac-Toe Game
 
 A simple and interactive Tic-Tac-Toe game built using HTML, CSS, and JavaScript.
 
-## ✨ Features
+# Features
 
 - Two-player gameplay (Player X and Player O)
 - Winning pattern detection
@@ -12,20 +12,20 @@ A simple and interactive Tic-Tac-Toe game built using HTML, CSS, and JavaScript.
 - New Game button
 - Interactive user interface
 
-## 🛠️ Technologies Used
+# Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
 
-## 🚀 How to Run
+# How to Run
 
 1. Clone or download this repository.
 2. Open the project folder in VS Code.
 3. Open `index.html` in your browser.
 4. Start playing!
 
-## 📚 What I Learned
+# What I Learned
 
 - JavaScript DOM manipulation
 - Event listeners
@@ -33,7 +33,7 @@ A simple and interactive Tic-Tac-Toe game built using HTML, CSS, and JavaScript.
 - Conditional statements
 - Game logic and winning patterns
 
-## 👨‍💻 Author
+# Author
 
 Created as my JavaScript practice project while learning web development.
 
